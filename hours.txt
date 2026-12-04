@@ -1,0 +1,8 @@
+Mon,4
+Tue.0
+Wed,2
+Thurs,four
+Fri,0
+Sat,0
+Sun,0
+

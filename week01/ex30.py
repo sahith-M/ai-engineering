@@ -6,8 +6,6 @@
 {}
 {'git': 1, 'push': 1, 'commit': 1}
 '''
-
-
 def counts(sentence):
     a=sentence.split()
     a=[x.lower() for x in a]
@@ -15,10 +13,10 @@ def counts(sentence):
    
     #print(a)
     for x in a:
-            if x in b:
-                b[x]+=1
-            else:
-                b[x]=1  
+        if x in b:
+            b[x]+=1
+        else:
+            b[x]=1  
     return b
 
 message=counts("the Cat sat on the mat")
