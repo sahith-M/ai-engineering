@@ -19,7 +19,7 @@ with open("hours.txt", "r", encoding="utf-8") as file:
         a=a.split(",")
         try:
             print(int(a[1]))
-        except (IndexError, ValueError) as e:   #Tuple to catch more than one error - except
+        except (IndexError, ValueError) as e:   #Tuple to catch more than one error - except  while bare except hids the exact bugs or error
             print(f"Bad line {line} - {e}")
     
 
