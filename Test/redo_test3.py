@@ -1,11 +1,12 @@
 # ["23:59", "24:00", "12:60", "" and "7"] -> ignore 24,60 and raise error List index out of range error?
 
 
-def total_minutes(mins):
+def total_minutes(*args):
+    print(args) # its a tuple of input argumrnts
     a=[]
     c=[]
    
-    for x in mins:
+    for x in args:
         b=x.split(":")
         if len(b)==2:
                 try:
@@ -18,5 +19,5 @@ def total_minutes(mins):
     total_sum=sum(x*60 for x in a) + sum(c)
     return total_sum
 
-list_fornow=total_minutes(["23:59", "24:00", "12:60", "7", "","1:2:3","-01:30","ad:cd"])
-print(list_fornow)
+times=["23:59", "24:00", "12:60", "7", "","1:2:3","-01:30","ad:cd"]
+print(total_minutes(*times))
