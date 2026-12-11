@@ -1,8 +1,9 @@
 # ["23:59", "24:00", "12:60", "" and "7"] -> ignore 24,60 and raise error List index out of range error?
 
 
-def total_minutes(*args):
+def total_minutes(*args , **kwargs):
     print(args) # its a tuple of input argumrnts
+    print(kwargs)
     a=[]
     c=[]
    
@@ -17,7 +18,13 @@ def total_minutes(*args):
                      continue
                      
     total_sum=sum(x*60 for x in a) + sum(c)
-    return total_sum
 
-times=["23:59", "24:00", "12:60", "7", "","1:2:3","-01:30","ad:cd"]
-print(total_minutes(*times))
+    unit=kwargs.get("unit","minutes")
+    if unit=="minutes":
+        return total_sum
+    if unit=="hours":
+         return total_sum/60
+    raise ValueError(f"Unsupported unit: {unit!r}")
+
+
+print(total_minutes("23:59", "1:00", unit="hours")) 
