@@ -15,14 +15,7 @@ def total_minutes(mins):
                 except ValueError:
                      continue
                      
-                     
-
-
     total_sum=sum(x*60 for x in a) + sum(c)
-
-
-       
-
     return total_sum
 
 list_fornow=total_minutes(["23:59", "24:00", "12:60", "7", "","1:2:3","-01:30","ad:cd"])
