@@ -32,6 +32,8 @@ def total_minutes(*args , **kwargs):
                      
     total_sum=sum(x.hours*60 + x.minutes for x in entries)
 
+    print(entries)
+
     unit=kwargs.get("unit","minutes")
     if unit=="minutes":
         return total_sum
